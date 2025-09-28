@@ -16,6 +16,7 @@ dependencies {
 
     implementation(project(':fmlloader'))
     implementation(project(':fmlcore'))
+    implementation(project(':authlib'))
 }
 
 ext {

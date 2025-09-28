@@ -32,6 +32,7 @@ dependencies {
     api "net.minecraftforge:JarJarSelector:${JARJAR_VERSION}"
     api "net.minecraftforge:JarJarMetadata:${JARJAR_VERSION}"
 
+    implementation(project(':authlib'))
     implementation("net.sf.jopt-simple:jopt-simple:${JOPT_SIMPLE_VERSION}")
     implementation("cpw.mods:securejarhandler:${SECUREJARHANDLER_VERSION}")
     implementation("net.minecraftforge:accesstransformers:${ACCESSTRANSFORMERS_VERSION}")

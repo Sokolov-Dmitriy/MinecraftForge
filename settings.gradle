@@ -4,6 +4,9 @@ pluginManagement {
         mavenLocal()
         maven { url = 'https://maven.minecraftforge.net/' }
     }
+    plugins {
+        id 'org.jetbrains.kotlin.jvm' version '2.2.0'
+    }
 }
 
 buildscript {
@@ -32,6 +35,7 @@ include 'fmlearlydisplay'
 include ':mcp'
 include ':fmlonly'
 include ':forge'
+include 'authlib'
 
 project(":mcp").projectDir = file("projects/mcp")
 project(":fmlonly").projectDir = file("projects/fmlonly")

@@ -13,6 +13,7 @@ dependencies {
     compileOnly("org.jetbrains:annotations:${JETBRAINS_ANNOTATIONS_VERSION}")
     implementation(project(':fmlloader'))
     implementation(project(':fmlcore'))
+    implementation(project(':authlib'))
 }
 
 task sourcesJar(type: Jar) {

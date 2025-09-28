@@ -15,6 +15,7 @@ dependencies {
     api("net.minecraftforge:eventbus:${EVENTBUS_VERSION}")
 
     implementation(project(':fmlloader'))
+    implementation(project(':authlib'))
     implementation("commons-io:commons-io:${COMMONS_IO_VERSION}")
 }
 
